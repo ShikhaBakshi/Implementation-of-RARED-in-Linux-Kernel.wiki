@@ -9,6 +9,6 @@
 
 ### Week 2(September 24 - 30, 2017)
 
--Read RED research paper.
--Read RARED paper and understands it adaptive nature and how its different from RED.
+- Read RED research paper.
+- Read RARED paper and understands it adaptive nature and how its different from RED.
 
