@@ -11,4 +11,5 @@
 
 - Read RED research paper.
 - Read RARED paper and understands it adaptive nature and how its different from RED.
+- And try to understand the RARED implementation in ns-3. 
 
