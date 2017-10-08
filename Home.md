@@ -11,5 +11,9 @@
 
 - Read RED research paper.
 - Read RARED paper and understands it adaptive nature and how its different from RED.
-- And try to understand the RARED implementation in ns-3. 
+
+### Week 3(Octoer 1 -7, 2017)
+-Trying to understand NS3 code of RARED.
+
+
 
