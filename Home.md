@@ -19,5 +19,6 @@
 - Upload linux source code in git repository
 - Understand RED code in sch_red.c file.
 
-
+###Week 5(October 15-22, 2017)
+- Added RARED function in red.h 
 
