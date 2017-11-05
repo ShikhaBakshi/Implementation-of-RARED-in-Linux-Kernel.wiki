@@ -22,3 +22,10 @@
 ### Week 5(October 15-22, 2017)
 - Added RARED function in red.h 
 
+### Week 6(October 23-29, 2017)
+- Updated RARED function in red.h to remove the warnings and errors and compiled it in the linux kernel.
+
+### Week 7(October 30-November 04, 2017)
+- Set the topology for running the code.
+-Tested the code using Flent. 
+
