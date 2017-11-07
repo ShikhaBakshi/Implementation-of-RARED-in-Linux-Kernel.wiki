@@ -36,6 +36,6 @@
 Successfully completed implementation of RARED in Linux kernel.
 
 ### List of files modified 
-1.net/sched/sch_red.c
-2.include/net/red.h
+1. net/sched/sch_red.c
+2. include/net/red.h
 
