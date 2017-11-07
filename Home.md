@@ -23,9 +23,19 @@
 - Added RARED function in red.h 
 
 ### Week 6(October 23-29, 2017)
-- Updated RARED function in red.h to remove the warnings and errors and compiled it in the linux kernel.
+- Compiled the code in Linux kernel
 
 ### Week 7(October 30-November 04, 2017)
-- Set the topology for running the code.
--Tested the code using Flent. 
+- Successfully set the topology of client-router-server.
+- Deployed RARED AQM on the router.
+- Installed FLENT.
+- Successfully tested RARED AQM using flent with and without traffic.
+- Generated the patch for RARED AQM in Linux kernel.
+
+### Summary 
+Successfully completed implementation of RARED in Linux kernel.
+
+### List of files modified 
+1.net/sched/sch_red.c
+2.include/net/red.h
 
