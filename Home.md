@@ -13,7 +13,7 @@
 - Read RARED paper and understands it adaptive nature and how its different from RED.
 
 ### Week 3 (October 1 - 7, 2017)
-- Trying to understand NS3 code of RARED.
+- Trying to understand ns-3 code of RARED.
 
 ### Week 4 (October 8 - 14, 2017)
 - Upload Linux source code in git repository
