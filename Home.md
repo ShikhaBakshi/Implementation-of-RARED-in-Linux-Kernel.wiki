@@ -12,20 +12,20 @@
 - Read RED research paper.
 - Read RARED paper and understands it adaptive nature and how its different from RED.
 
-### Week 3 (October 1 -7, 2017)
+### Week 3 (October 1 - 7, 2017)
 - Trying to understand NS3 code of RARED.
 
-### Week 4 (October 8-14, 2017)
+### Week 4 (October 8 - 14, 2017)
 - Upload Linux source code in git repository
 - Understand RED code in sch_red.c file.
 
-### Week 5 (October 15-22, 2017)
+### Week 5 (October 15 - 22, 2017)
 - Added RARED function in red.h 
 
-### Week 6 (October 23-29, 2017)
+### Week 6 (October 23 - 29, 2017)
 - Compiled the code in Linux kernel
 
-### Week 7 (October 30-November 04, 2017)
+### Week 7 (October 30 - November 04, 2017)
 - Successfully set the topology of client-router-server.
 - Deployed RARED AQM on the router.
 - Installed Flent.
